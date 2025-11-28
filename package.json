@@ -1,0 +1,20 @@
+{
+  "name": "mysqinfo",
+  "version": "1.2.8",
+  "description": "更加便捷的通过node使用mysql数据库,包含后端的基本操作函数",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mysql",
+    "mysqlinfo",
+    "Convenient operation database",
+    "Back-end basic operation"
+  ],
+  "author": "BAIHAOWEN",
+  "license": "MIT",
+  "dependencies": {
+    "mysql": "^2.18.1"
+  }
+}
